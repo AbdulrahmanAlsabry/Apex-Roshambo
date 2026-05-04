@@ -81,6 +81,8 @@ enWinner WhoWonTheRound(stRoundInfo RoundInfo)
     case enGameChoice::Scissors:
         return (RoundInfo.ComputerChoice == enGameChoice::Stone) ? enWinner::Computer : enWinner::Player1;
     }
+
+    return enWinner::Draw;
 }
 
 // Function: WhoWonTheGame
